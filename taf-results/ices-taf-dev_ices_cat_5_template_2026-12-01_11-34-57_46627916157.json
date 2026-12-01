@@ -1,0 +1,25 @@
+{
+  "repository": "ices-taf-dev_ices_cat_5_template",
+  "timestamp": "2026-12-01T11:34:57",
+  "taf_version": "4.4.0",
+  "qctaf_version": "2026.5.23",
+  "github_sha": "fd36ccc75c4a3afd41c67087f6d38bcd5e8b2a3d",
+  "github_run_id": "46627916157",
+  "dependencies": {
+    "requested": ["dplyr", "ggplot2", "htmlTable", "icesSAG", "icesTAF", "rmarkdown", "tidyr"],
+    "missing": ["htmlTable", "icesSAG", "icesTAF"],
+    "installed": ["htmlTable", "icesSAG", "icesTAF"],
+    "failed": []
+  },
+  "boot_passed": true,
+  "runs_passed": false,
+  "script_status": {
+    "utilities.R": true,
+    "data.R": true,
+    "output.R": false,
+    "report.R": false
+  },
+  "collected_directories": ["boot/data", "data", "output", "report"],
+  "results_directory": "taf-results",
+  "passed": false
+}
